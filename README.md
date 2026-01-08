@@ -11,7 +11,7 @@
 - HTML5
 
 ## Live Demo 
-[View Live](link)
+[View Live](https://mmoloki.netlify.app/)
 
 ## What's Next
 Tomorrow I'll style this page with CSS!
