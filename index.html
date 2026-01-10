@@ -1,206 +1,101 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mmoloki - Personal Bio</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mmoloki - Personal Bio</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body>
-    <header>
-        <nav aria-label="Main navigation">
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main>
-        <section id="profile">
-            <img src="/Profile picture.jpeg" alt="Profile photo of Mmoloki">
-            <h1>Hi, I'm Mmoloki</h1>
-            <p>Aspiring Full-Stack Developer | Problem Solver | Lifelong Learner</p>
-        </section>
 
-        <section id="about">
-            <h2>About Me</h2>
-            <article>
-                <p>
-                    I'm a second-year student passionate about web development and technology. 
-                    Currently on a journey to become a full-stack developer, I'm committed to 
-                    learning and building projects that solve real problems.
-                </p>
-                <p>
-                    When I'm not coding, you can find me reading tech blogs, watching coding 
-                    tutorials, or brainstorming my next project idea. I believe in the power 
-                    of continuous learning and the importance of building in public.
-                </p>
-                <p>
-                    <strong>Fun fact:</strong> I'm documenting my entire coding journey and 
-                    plan to share everything I learn along the way!
-                </p>
-            </article>
-        </section>
+  <header class="page-header">
+    <nav aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-        <section id="skills">
-            <h2>Skills & Technologies</h2>
-            
-            <h3>Currently Learning</h3>
-            <ul>
-                <li>HTML5 - Semantic markup and accessibility</li>
-                <li>CSS3 - Layout, responsive design, animations</li>
-                <li>JavaScript - ES6+, DOM manipulation, async programming</li>
-                <li>Git & GitHub - Version control and collaboration</li>
-            </ul>
-            
-            <h3>Planning to Learn</h3>
-            <ul>
-                <li>React - Modern front-end development</li>
-                <li>Node.js - Server-side JavaScript</li>
-                <li>PostgreSQL - Database management</li>
-                <li>Next.js - Full-stack React framework</li>
-            </ul>
-            
-            <h3>Soft Skills</h3>
-            <ul>
-                <li>Problem-solving and analytical thinking</li>
-                <li>Self-directed learning</li>
-                <li>Attention to detail</li>
-                <li>Time management</li>
-            </ul>
-        </section>
+  <main class="container">
 
-        <!-- Contact section -->
-        <section id="contact">
-            <h2>Get In Touch</h2>
-            <p>
-                Interested in collaborating or just want to say hi? 
-                Fill out the form below and I'll get back to you!
-            </p>
-            
-            <form action="#" method="POST">
-                <!-- Name field -->
-                <div>
-                    <label for="name">Full Name *</label>
-                    <input 
-                        type="text" 
-                        id="name" 
-                        name="name" 
-                        required 
-                        minlength="2"
-                        placeholder="John Doe"
-                    >
-                </div>
-                
-                <!-- Email field -->
-                <div>
-                    <label for="email">Email Address *</label>
-                    <input 
-                        type="email" 
-                        id="email" 
-                        name="email" 
-                        required
-                        placeholder="john@example.com"
-                    >
-                </div>
-                
-                <!-- Phone field (optional) -->
-                <div>
-                    <label for="phone">Phone Number</label>
-                    <input 
-                        type="tel" 
-                        id="phone" 
-                        name="phone"
-                        placeholder="+27 123 456 7890"
-                    >
-                </div>
-                
-                <!-- Subject field -->
-                <div>
-                    <label for="subject">Subject *</label>
-                    <select id="subject" name="subject" required>
-                        <option value="">-- Please select --</option>
-                        <option value="collaboration">Collaboration Opportunity</option>
-                        <option value="question">General Question</option>
-                        <option value="feedback">Feedback</option>
-                        <option value="other">Other</option>
-                    </select>
-                </div>
-                
-                <!-- Message field -->
-                <div>
-                    <label for="message">Message *</label>
-                    <textarea 
-                        id="message" 
-                        name="message" 
-                        rows="6" 
-                        required
-                        minlength="10"
-                        placeholder="Tell me what you're thinking..."
-                    ></textarea>
-                </div>
-                
-                <!-- Contact preference -->
-                <fieldset>
-                    <legend>Preferred Contact Method</legend>
-                    <div>
-                        <input type="radio" id="email-pref" name="contact-method" value="email" checked>
-                        <label for="email-pref">Email</label>
-                    </div>
-                    <div>
-                        <input type="radio" id="phone-pref" name="contact-method" value="phone">
-                        <label for="phone-pref">Phone</label>
-                    </div>
-                </fieldset>
-                
-                <!-- Newsletter subscription -->
-                <div>
-                    <input type="checkbox" id="newsletter" name="newsletter">
-                    <label for="newsletter">
-                        Subscribe to my newsletter for updates on my coding journey
-                    </label>
-                </div>
-                
-                <!-- Submit button -->
-                <button type="submit">Send Message</button>
-            </form>
-        </section>
-    </main>
-    <!-- Footer -->
-    <footer>
-        <section>
-            <h2>Connect With Me</h2>
-            <ul>
-                <li>
-                    <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">
-                        GitHub
-                    </a>
-                </li>
-                <li>
-                    <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer">
-                        LinkedIn
-                    </a>
-                </li>
-                <li>
-                    <a href="https://twitter.com/yourusername" target="_blank" rel="noopener noreferrer">
-                        Twitter
-                    </a>
-                </li>
-                <li>
-                    <a href="mailto:your.email@example.com">
-                        Email
-                    </a>
-                </li>
-            </ul>
-        </section>
-        
+    <section id="profile" class="card profile">
+      <img src="Profile-picture.jpeg" alt="Profile photo of Mmoloki" />
+      <h1>Hi, I'm Mmoloki</h1>
+      <p>Aspiring Full-Stack Developer | Problem Solver | Lifelong Learner</p>
+    </section>
+
+    <section id="about" class="card">
+      <h2>About Me</h2>
+      <article>
         <p>
-            <small>
-                &copy; 2026 Mmoloki. Built with HTML5. Day 1 of my coding journey!
-            </small>
+          I'm a second-year student passionate about web development and technology.
+          Currently on a journey to become a full-stack developer, I'm committed to
+          learning and building projects that solve real problems.
         </p>
-    </footer>
-</body>
-</html>
+        <p>
+          When I'm not coding, you can find me reading tech blogs, watching coding
+          tutorials, or brainstorming my next project idea.
+        </p>
+        <p>
+          <strong>Fun fact:</strong> I'm documenting my entire coding journey and
+          sharing everything I learn along the way.
+        </p>
+      </article>
+    </section>
+
+    <section id="skills" class="card">
+      <h2>Skills & Technologies</h2>
+
+      <h3>Currently Learning</h3>
+      <ul>
+        <li>HTML5 – Semantic markup & accessibility</li>
+        <li>CSS3 – Layout & responsive design</li>
+        <li>JavaScript – ES6+, DOM manipulation</li>
+        <li>Git & GitHub – Version control</li>
+      </ul>
+
+      <h3>Planning to Learn</h3>
+      <ul>
+        <li>React</li>
+        <li>Node.js</li>
+        <li>PostgreSQL</li>
+        <li>Next.js</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Get In Touch</h2>
+
+      <form>
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" required />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5"></textarea>
+        </div>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="page-footer">
+    <p>
+      <small>&copy; 2026 Mmoloki · Built with HTML & CSS</small>
+    </p>
+  </footer>
+
 </body>
 </html>
